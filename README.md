@@ -1,52 +1,53 @@
-# Satellite-Orbit-Experiment
-A Python-based satellite orbit simulation using mathematical models of circular orbital mechanics.
+Applied Mathematics & Aerospace Engineering Projects
 
-Project Overview
+Welcome to my technical project portfolio. This repository showcases my work in Python programming, applied and computational mathematics, scientific modeling, and aerospace engineering.
 
-The Satellite Orbit Simulator is a beginner-level aerospace and computational mathematics project developed using Python. The project explores how satellites orbit Earth by applying fundamental orbital mechanics equations and computational methods.
+As an undergraduate student interested in applied mathematics, space systems, and aerospace engineering, I use these projects to strengthen my programming abilities, apply mathematical concepts to real-world problems, and develop practical technical experience.
 
-The simulator calculates satellite orbital radius, orbital velocity, and orbital period based on a specified altitude above Earth's surface.
+My projects focus on using computation and mathematical models to explore problems related to satellite systems, orbital mechanics, and space mission analysis.
 
-The purpose of this project is to explore the relationship between mathematics, programming, and aerospace engineering while developing practical computational skills.
+Projects
 
-Project Objectives: 
+1. Satellite Orbit Simulator
 
-Calculate satellite orbital radius based on altitude.
+Status: Initial Version and Altitude Comparison Completed
+
+Technologies: Python, NumPy, Matplotlib, Google Colab
+
+A Python-based computational project that models the fundamental mechanics of a satellite orbiting Earth. The project applies mathematical equations from orbital mechanics to calculate important orbital characteristics based on satellite altitude.
+
+Objectives:
+
+Calculate satellite orbital radius using its altitude above Earth's surface.
 
 Determine orbital velocity using Earth's gravitational parameter.
 
-Calculate the time required for a satellite to complete one orbit.
+Calculate the time required to complete one orbital revolution.
 
-Explore how changes in satellite altitude affect orbital characteristics.
+Investigate how changing satellite altitude affects orbital velocity and period.
 
 Apply mathematical equations through Python programming.
 
-Mathematical Concepts: 
+Visualize and compare orbital characteristics using graphs.
 
-The simulator uses three fundamental orbital mechanics equations.
+Mathematical Concepts:
 
-1. Orbital Radius
-
-Calculates the distance between Earth's center and the satellite.
+Orbital Radius:
 
 [
-r = R_E + h
+r=R_E+h
 ]
 
-2. Orbital Velocity
-
-Calculates the velocity required to maintain a circular orbit.
+Orbital Velocity:
 
 [
-v = \sqrt{\frac{\mu}{r}}
+v=\sqrt{\frac{\mu}{r}}
 ]
 
-3. Orbital Period
-
-Calculates the time required to complete one orbital revolution.
+Orbital Period:
 
 [
-T = 2\pi\sqrt{\frac{r^3}{\mu}}
+T=2\pi\sqrt{\frac{r^3}{\mu}}
 ]
 
 Where:
@@ -63,33 +64,7 @@ Where:
 
 (T) = Orbital period
 
-Technologies Used
-
-Python – Primary programming language.
-
-NumPy – Numerical calculations and array operations.
-
-Matplotlib – Data visualization and orbital plotting.
-
-Google Colab – Development and execution environment.
-
-Project Features
-
-User-defined satellite altitude.
-
-Automatic orbital radius calculation.
-
-Orbital velocity calculations.
-
-Orbital period calculations.
-
-Circular orbit visualization.
-
-Comparison of orbital characteristics at different altitudes.
-
-Simulation Parameters
-
-The initial simulation uses the following values:
+Simulation Parameters:
 
 Parameter
 
@@ -111,9 +86,35 @@ Orbital Model
 
 Circular Orbit
 
-Scientific Assumptions and Limitations
+Completed Experiments:
 
-This project uses a simplified two-body gravitational model and assumes:
+I expanded the initial model to investigate how orbital characteristics change at different satellite altitudes.
+
+The altitude comparison included:
+
+300 km
+
+400 km
+
+500 km
+
+600 km
+
+800 km
+
+Using Python and Matplotlib, I calculated and graphed orbital velocity and orbital period across these altitudes.
+
+Key Findings:
+
+Orbital velocity decreases as satellite altitude increases.
+
+Orbital period increases as satellite altitude increases.
+
+Satellites at different altitudes have different orbital characteristics.
+
+Scientific Assumptions and Limitations:
+
+The model uses a simplified two-body gravitational system and assumes:
 
 The satellite follows a circular orbit.
 
@@ -123,44 +124,182 @@ Earth's gravitational parameter remains constant.
 
 Atmospheric drag and other external disturbances are ignored.
 
-These assumptions allow the project to focus on fundamental orbital mechanics calculations.
+2. Space Mission Trajectory Model
 
-Future Improvements
+Status: In Progress
 
-Potential improvements include:
+Technologies: Python, NumPy, Matplotlib, Google Colab
 
-Implementing elliptical orbit simulations.
+A computational mathematics project exploring the relationship between spacecraft velocity, travel distance, and mission travel time.
 
-Modeling multiple satellites simultaneously.
+The initial model investigates simplified spacecraft travel between two celestial bodies using mathematical equations and Python calculations. The project uses an Earth-to-Mars example to examine how different spacecraft velocities affect estimated travel times.
 
-Adding interactive orbital visualizations.
+Objectives:
 
-Investigating orbital perturbations.
+Calculate spacecraft travel time using distance and velocity.
 
-Incorporating atmospheric drag into more advanced models.
+Compare travel times across different velocity scenarios.
 
-Developing satellite ground-track visualizations.
+Investigate the mathematical relationship between velocity and travel time.
 
-Skills Developed
+Use Python to perform calculations and organize simulation results.
 
-Through this project, I developed foundational experience in:
+Visualize the relationship between spacecraft velocity and travel time.
 
-Python programming.
+Develop a foundation for more advanced trajectory modeling.
 
-Applied mathematics.
+Mathematical Concepts:
 
-Computational problem-solving.
+The initial model uses the constant-velocity equation:
 
-Orbital mechanics.
+[
+t=\frac{d}{v}
+]
 
-Scientific data visualization.
+Where:
 
-Mathematical modeling.
+(t) = Travel time
 
-Author
+(d) = Distance traveled
 
-An undergraduate student interested in applied and computational mathematics, aerospace engineering, satellite systems, and space exploration.
+(v) = Constant spacecraft velocity
 
-Project Status: Initial Version Completed
+Initial Simulation Parameters:
 
-This project represents an ongoing exploration of computational mathematics and its applications to aerospace engineering.
+Parameter
+
+Value
+
+Departure Body
+
+Earth
+
+Destination Body
+
+Mars
+
+Assumed Distance
+
+300,000,000 km
+
+Scenario 1 Velocity
+
+20 km/s
+
+Scenario 2 Velocity
+
+25 km/s
+
+Scenario 3 Velocity
+
+30 km/s
+
+Initial Results:
+
+Velocity
+
+Estimated Travel Time
+
+20 km/s
+
+173.61 days
+
+25 km/s
+
+138.89 days
+
+30 km/s
+
+115.74 days
+
+Current Project Focus:
+
+The initial calculations demonstrate how increasing spacecraft velocity reduces estimated travel time when distance remains constant.
+
+The project is being developed to introduce additional mathematical and computational concepts, including:
+
+Acceleration and changing velocity.
+
+Derivatives and rates of change.
+
+Numerical methods.
+
+More advanced trajectory modeling.
+
+Scientific Assumptions and Limitations:
+
+The initial model assumes constant velocity and a fixed travel distance. It does not account for planetary motion, gravitational effects, orbital transfers, or spacecraft propulsion constraints. Therefore, its travel times are educational estimates rather than realistic mission predictions.
+
+Technologies & Tools
+
+Technology
+
+Application
+
+Python
+
+Programming and computational modeling
+
+NumPy
+
+Numerical calculations and array operations
+
+Matplotlib
+
+Scientific graphs and data visualization
+
+Google Colab
+
+Development and execution environment
+
+Git & GitHub
+
+Version control and project documentation
+
+Technical Skills Developed
+
+Through these projects, I am developing experience in:
+
+Python programming
+
+Applied and computational mathematics
+
+Mathematical modeling
+
+Numerical calculations
+
+Scientific data visualization
+
+Orbital mechanics
+
+Aerospace engineering fundamentals
+
+Computational problem-solving
+
+Research-oriented technical development
+
+Academic & Career Interests
+
+My technical interests include:
+
+Applied and computational mathematics
+
+Aerospace engineering
+
+Space systems engineering
+
+Satellite systems and orbital mechanics
+
+Spacecraft trajectory analysis
+
+Planetary science and exploration
+
+Scientific computing
+
+I am particularly interested in exploring how mathematics and computational methods can contribute to the design, analysis, and development of spacecraft and space missions.
+
+About This Repository
+
+This portfolio is a continuing record of my technical development as an undergraduate student. Each project is an opportunity to strengthen my mathematical foundation, improve my programming skills, and gain practical experience applying computational techniques to engineering and scientific problems.
+
+Additional projects and improvements will be documented as they are developed.
